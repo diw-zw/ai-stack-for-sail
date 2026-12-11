@@ -1,0 +1,18 @@
+ai-stack-on-sail
+Copyright 2026 The flytiger-eco Authors
+
+This product includes software developed by third parties. The following
+third-party components are used by this project:
+
+Apache License 2.0:
+  - github.com/spf13/cobra
+  - github.com/spf13/pflag
+
+MIT License:
+  - github.com/inconshreveable/mousetrap
+  - gopkg.in/yaml.v3 (dual MIT / Apache-2.0)
+
+The exact dependency versions are recorded in go.mod. Each component's full
+license text is available in its upstream source repository and Go module
+archive. When dependencies are redistributed, their respective license and
+notice terms must be preserved.

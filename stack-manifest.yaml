@@ -1,0 +1,33 @@
+# Component chart versions and digests are pinned here. The zero digests are
+# intentional placeholders until the component chart artifacts are published.
+apiVersion: sail/v1alpha1
+kind: StackManifest
+components:
+  - name: dra-driver-for-sail
+    chartVersion: 0.1.5
+    sha256: 0000000000000000000000000000000000000000000000000000000000000000
+    tier: 1
+    namespace: kube-system
+  - name: device-plugin-for-sail
+    chartVersion: 0.3.2
+    sha256: 0000000000000000000000000000000000000000000000000000000000000000
+    tier: 1
+    namespace: kube-system
+  - name: node-problem-detector-for-sail
+    chartVersion: 0.2.0
+    sha256: 0000000000000000000000000000000000000000000000000000000000000000
+    tier: 2
+    namespace: kube-system
+  - name: device-exporter-for-sail
+    chartVersion: 0.4.0
+    sha256: 0000000000000000000000000000000000000000000000000000000000000000
+    tier: 2
+    namespace: kube-system
+  - name: pod-autoscaler-for-sail
+    chartVersion: 0.2.1
+    sha256: 0000000000000000000000000000000000000000000000000000000000000000
+    tier: 3
+    namespace: kube-system
+constraints:
+  kubernetes: ">=1.28"
+  accelerator: ppu
