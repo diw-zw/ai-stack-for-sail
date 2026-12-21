@@ -1,0 +1,32 @@
+name: website-test-deployment
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - website/**
+      - .github/workflows/website-test-deploy.yml
+
+permissions:
+  contents: read
+
+jobs:
+  test-deploy:
+    name: Test website build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Build website
+        run: npm run build
